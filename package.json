@@ -1,0 +1,20 @@
+{
+  "name": "idef0-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IDEF0 Studio: offline IDEF0/DFD/IDEF3 diagram editor and an MCP server for its .idef0.json models",
+  "bin": {
+    "idef0-studio-mcp": "mcp/server.js"
+  },
+  "scripts": {
+    "mcp": "node mcp/server.js",
+    "test": "node --test \"mcp/test/*.test.js\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
